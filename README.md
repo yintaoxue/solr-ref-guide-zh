@@ -1,3 +1,5 @@
+
+
 # Apache Solr 官方参考手册4.10（中文版） #
 本文档是Apache Solr项目官方参考文档4.10（[Apache Solr Reference Guide 4.10](http://archive.apache.org/dist/lucene/solr/ref-guide/apache-solr-ref-guide-4.10.pdf)）的中文翻译版，旨在方便大家学习和使用Solr，Solr官方手册能够系统完整的介绍Solr的功能，模块介绍得详细可操作，可以了解设计思路和最佳实践，对Solr有更加准确完整的学习和掌握。
 
@@ -15,7 +17,7 @@
 ### 1 [关于](solr-ref-guide-zh/1-about-this-guide.md) ###
 ### 2 [开始使用Solr](solr-ref-guide-zh/2.0-getting-started.md) ###
 ### 3 [升级Solr](solr-ref-guide-zh/3.0-upgrading-solr.md) ###
-### 4 [Solr管理后台](solr-ref-guide-zh/4.0-using-the-solr-administration-user-interface.md) ####
+### 4 [Solr管理后台](solr-ref-guide-zh/4.0-using-the-solr-administration-user-interface.md) ###
 ### 5 [文档、字段和schema设计](solr-ref-guide-zh/5.0-documents-fields-schema-design.md) ###
 
 ----------
